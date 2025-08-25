@@ -1,0 +1,16 @@
+{
+  "username": "user1",
+  "password": "user1",
+  "confirmPassword": "user1",
+  "email": "user1@gmail.com",
+  "gender": "Male",
+  "hobbies": [
+    "Reading",
+    "Traveling"
+  ],
+  "profilePic": "/uploads/1753500687608-993372395.png",
+  "otherPics": [
+    "/uploads/1753500687610-769137239.png",
+    "/uploads/1753500687616-462227857.png"
+  ]
+}

@@ -1,0 +1,121 @@
+<h1>Registration Form</h1>
+<form action="/" method="post" enctype="multipart/form-data">
+    <label>Username:</label>
+    <input type="text" name="username" value="<%= data.username || '' %>" />
+    <% if (errors.username) { %><p style="color:red;"><%= errors.username %></p><% } %>
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" value="<%= data.password || '' %>" />
+    <% if (errors.password) { %><p style="color:red;"><%= errors.password %></p><% } %>
+    <br><br>
+
+    <label>Confirm Password:</label>
+    <input type="password" name="confirmPassword" value="<%= data.confirmPassword || '' %>" />
+    <% if (errors.confirmPassword) { %><p style="color:red;"><%= errors.confirmPassword %></p><% } %>
+    <br><br>
+
+    <label>Email:</label>
+    <input type="text" name="email" value="<%= data.email || '' %>" />
+    <% if (errors.email) { %><p style="color:red;"><%= errors.email %></p><% } %>
+    <br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male" <%= data.gender === 'Male' ? 'checked' : '' %> /> Male
+    <input type="radio" name="gender" value="Female" <%= data.gender === 'Female' ? 'checked' : '' %> /> Female
+    <% if (errors.gender) { %><p style="color:red;"><%= errors.gender %></p><% } %>
+    <br><br>
+
+    <label>Hobbies:</label><br>
+    <% const hobbiesList = ['Reading', 'Traveling', 'Sports', 'Music']; %>
+    <% hobbiesList.forEach(hobby => { %>
+        <input type="checkbox" name="hobbies" value="<%= hobby %>" 
+            <%= data.hobbies && data.hobbies.includes(hobby) ? 'checked' : '' %> /> <%= hobby %><br>
+    <% }) %>
+    <% if (errors.hobbies) { %><p style="color:red;"><%= errors.hobbies %></p><% } %>
+    <br>
+
+    <label>Profile Pic:</label>
+    <input type="file" name="profilePic" accept="image/*" />
+    <% if (errors.profilePic) { %><p style="color:red;"><%= errors.profilePic %></p><% } %>
+    <br><br>
+
+    <label>Other Pics (multiple):</label>
+    <input type="file" name="otherPics" accept="image/*" multiple />
+    <br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <h1>Registration Form</h1>
+<form action="/" method="post" enctype="multipart/form-data">
+    <label>Username:</label>
+    <input type="text" name="username" />
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" />
+    <br><br>
+
+    <label>Confirm Password:</label>
+    <input type="password" name="confirmPassword" />
+    <br><br>
+
+    <label>Email:</label>
+    <input type="text" name="email" />
+    <br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male" /> Male
+    <input type="radio" name="gender" value="Female" /> Female
+    <br><br>
+
+    <label>Hobbies:</label><br>
+    <input type="checkbox" name="hobbies" value="Reading" /> Reading<br>
+    <input type="checkbox" name="hobbies" value="Traveling" /> Traveling<br>
+    <input type="checkbox" name="hobbies" value="Sports" /> Sports<br>
+    <input type="checkbox" name="hobbies" value="Music" /> Music<br>
+    <br>
+
+    <label>Profile Pic:</label>
+    <input type="file" name="profilePic" accept="image/*" />
+    <br><br>
+
+    <label>Other Pics (multiple):</label>
+    <input type="file" name="otherPics" accept="image/*" multiple />
+    <br><br>
+
+    <button type="submit">Submit</button>
+</form> -->
+
+
+
+
+
+
+
+
+
+

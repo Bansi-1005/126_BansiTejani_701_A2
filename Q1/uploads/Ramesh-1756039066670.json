@@ -1,0 +1,16 @@
+{
+  "username": "Ramesh",
+  "password": "1234",
+  "confirmPassword": "1234",
+  "email": "ramesh@gmail.com",
+  "gender": "Male",
+  "hobbies": [
+    "Reading",
+    "Traveling"
+  ],
+  "profilePic": "/uploads/1756039066648-446361154.jpg",
+  "otherPics": [
+    "/uploads/1756039066658-204485961.jpg",
+    "/uploads/1756039066658-285316117.jpg"
+  ]
+}
